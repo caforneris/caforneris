@@ -9,6 +9,6 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="year-dark.svg">
-  <img src="year-light.svg" alt="A closer look at 2026, 1 January to 6 October: commits, pull requests, reviews and releases for the year, commits per week, when the commits land by weekday and hour, and the mix of languages and kinds of work." width="840">
+  <source media="(prefers-color-scheme: dark)" srcset="details-dark.svg">
+  <img src="details-light.svg" alt="A closer look at every year: commits, pull requests, reviews and releases, commits per month, when the commits land by weekday and hour, and the mix of languages and kinds of work." width="840">
 </picture>
