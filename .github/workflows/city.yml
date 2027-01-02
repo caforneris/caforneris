@@ -16,11 +16,13 @@ jobs:
       - name: Fetch the contribution calendar and redraw
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 city.py --fetch
+        run: |
+          python3 city.py --fetch
+          python3 years.py
       - name: Commit if anything changed
         run: |
           git config user.name "caforneris"
           git config user.email "craig.forneris@populous.com"
-          git add days.json city-light.svg city-dark.svg
+          git add days.json city-light.svg city-dark.svg years-light.svg years-dark.svg
           git diff --cached --quiet || git commit -m "Update the city"
           git push

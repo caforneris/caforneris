@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 864" width="840" height="864" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' role="img" aria-label="2026 so far: my year of work in counts and shapes">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 864" width="840" height="864" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' role="img" aria-label="A closer look at 2026, 1 January to 6 October: my work in counts and shapes">
 <rect width="840" height="864" rx="12" fill="#fcfcfb"/>
-<text x="28.0" y="50.0" font-size="20" font-weight="600" fill="#0b0b0b" text-anchor="start">2026 so far</text>
+<text x="28.0" y="50.0" font-size="20" font-weight="600" fill="#0b0b0b" text-anchor="start">A closer look at 2026</text>
 <text x="28.0" y="70.0" font-size="13" font-weight="400" fill="#52514e" text-anchor="start">1 January to 6 October. My own work, across public and private repositories.</text>
 <text x="28.0" y="104.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">Commits</text>
 <text x="28.0" y="150.0" font-size="48" font-weight="600" fill="#0b0b0b" text-anchor="start">3,213</text>

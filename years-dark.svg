@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 660" width="840" height="660" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' role="img" aria-label="All my years so far: 22,011 contributions on 715 days">
+<rect width="840" height="660" rx="12" fill="#1a1a19"/>
+<text x="28.0" y="50.0" font-size="20" font-weight="600" fill="#f0efec" text-anchor="start">2024 to today</text>
+<text x="28.0" y="70.0" font-size="13" font-weight="400" fill="#c3c2b7" text-anchor="start">8 January 2024 to 2 January 2027. Everything GitHub counts, in public and private repositories.</text>
+<text x="28.0" y="104.0" font-size="12" font-weight="400" fill="#c3c2b7" text-anchor="start">Contributions</text>
+<text x="28.0" y="150.0" font-size="48" font-weight="600" fill="#f0efec" text-anchor="start">22,011</text>
+<text x="260.0" y="104.0" font-size="12" font-weight="400" fill="#c3c2b7" text-anchor="start">Active days</text>
+<text x="260.0" y="134.0" font-size="24" font-weight="600" fill="#f0efec" text-anchor="start">715</text>
+<text x="260.0" y="151.0" font-size="11" font-weight="400" fill="#898781" text-anchor="start">of 1,091</text>
+<text x="400.0" y="104.0" font-size="12" font-weight="400" fill="#c3c2b7" text-anchor="start">Longest streak</text>
+<text x="400.0" y="134.0" font-size="24" font-weight="600" fill="#f0efec" text-anchor="start">96</text>
+<text x="400.0" y="151.0" font-size="11" font-weight="400" fill="#898781" text-anchor="start">days in a row</text>
+<text x="540.0" y="104.0" font-size="12" font-weight="400" fill="#c3c2b7" text-anchor="start">Busiest day</text>
+<text x="540.0" y="134.0" font-size="24" font-weight="600" fill="#f0efec" text-anchor="start">892</text>
+<text x="540.0" y="151.0" font-size="11" font-weight="400" fill="#898781" text-anchor="start">28 December 2026</text>
+<text x="700.0" y="104.0" font-size="12" font-weight="400" fill="#c3c2b7" text-anchor="start">This year</text>
+<text x="700.0" y="134.0" font-size="24" font-weight="600" fill="#f0efec" text-anchor="start">299</text>
+<text x="700.0" y="151.0" font-size="11" font-weight="400" fill="#898781" text-anchor="start">so far</text>
+<text x="28.0" y="192.0" font-size="14" font-weight="600" fill="#f0efec" text-anchor="start">Contributions per month</text>
+<path d="M68,342.0H812" stroke="#2c2c2a" stroke-width="1"/>
+<text x="60.0" y="346.0" font-size="11" font-weight="400" fill="#898781" text-anchor="end">0</text>
+<path d="M68,303.4H812" stroke="#2c2c2a" stroke-width="1"/>
+<text x="60.0" y="307.4" font-size="11" font-weight="400" fill="#898781" text-anchor="end">2,000</text>
+<path d="M68,264.8H812" stroke="#2c2c2a" stroke-width="1"/>
+<text x="60.0" y="268.8" font-size="11" font-weight="400" fill="#898781" text-anchor="end">4,000</text>
+<path d="M68,226.2H812" stroke="#2c2c2a" stroke-width="1"/>
+<text x="60.0" y="230.2" font-size="11" font-weight="400" fill="#898781" text-anchor="end">6,000</text>
+<path d="M69.0,342.0v-0.0q0,-1.0 1.0,-1.0h16.1q1.0,0 1.0,1.0v0.0z" fill="#2a78d6"/>
+<text x="68.0" y="360.0" font-size="11" font-weight="400" fill="#898781" text-anchor="start">2024</text>
+<path d="M89.1,342.0v-0.0q0,-2.1 2.1,-2.1h13.9q2.1,0 2.1,2.1v0.0z" fill="#2a78d6"/>
+<path d="M109.2,342.0v-0.1q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v0.1z" fill="#2a78d6"/>
+<path d="M129.3,342.0v-0.0q0,-2.8 2.8,-2.8h12.6q2.8,0 2.8,2.8v0.0z" fill="#2a78d6"/>
+<path d="M149.4,342.0v-0.0q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v0.0z" fill="#2a78d6"/>
+<path d="M169.5,342.0v-1.2q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v1.2z" fill="#2a78d6"/>
+<path d="M189.6,342.0v-0.2q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v0.2z" fill="#2a78d6"/>
+<path d="M209.8,342.0v-0.0q0,-2.7 2.7,-2.7h12.7q2.7,0 2.7,2.7v0.0z" fill="#2a78d6"/>
+<path d="M229.9,342.0v-2.2q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v2.2z" fill="#2a78d6"/>
+<path d="M250.0,342.0v-0.2q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v0.2z" fill="#2a78d6"/>
+<path d="M270.1,342.0v-4.4q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v4.4z" fill="#2a78d6"/>
+<path d="M290.2,342.0v-2.8q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v2.8z" fill="#2a78d6"/>
+<path d="M310.3,342.0v-2.5q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v2.5z" fill="#2a78d6"/>
+<text x="309.3" y="360.0" font-size="11" font-weight="400" fill="#898781" text-anchor="start">2025</text>
+<path d="M330.4,342.0v-1.5q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v1.5z" fill="#2a78d6"/>
+<path d="M350.5,342.0v-2.3q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v2.3z" fill="#2a78d6"/>
+<path d="M370.6,342.0v-2.4q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v2.4z" fill="#2a78d6"/>
+<path d="M390.7,342.0v-1.1q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v1.1z" fill="#2a78d6"/>
+<path d="M410.8,342.0v-1.5q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v1.5z" fill="#2a78d6"/>
+<path d="M430.9,342.0v-0.0q0,-3.7 3.7,-3.7h10.7q3.7,0 3.7,3.7v0.0z" fill="#2a78d6"/>
+<path d="M451.1,342.0v-0.0q0,-3.6 3.6,-3.6h11.0q3.6,0 3.6,3.6v0.0z" fill="#2a78d6"/>
+<path d="M471.2,342.0v-2.2q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v2.2z" fill="#2a78d6"/>
+<path d="M491.3,342.0v-5.7q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v5.7z" fill="#2a78d6"/>
+<path d="M511.4,342.0v-0.0q0,-1.1 1.1,-1.1h15.9q1.1,0 1.1,1.1v0.0z" fill="#2a78d6"/>
+<path d="M531.5,342.0v-2.9q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v2.9z" fill="#2a78d6"/>
+<path d="M551.6,342.0v-3.8q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v3.8z" fill="#2a78d6"/>
+<text x="550.6" y="360.0" font-size="11" font-weight="400" fill="#898781" text-anchor="start">2026</text>
+<path d="M571.7,342.0v-3.9q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v3.9z" fill="#2a78d6"/>
+<path d="M591.8,342.0v-3.8q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v3.8z" fill="#2a78d6"/>
+<path d="M611.9,342.0v-3.3q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v3.3z" fill="#2a78d6"/>
+<path d="M632.0,342.0v-11.1q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v11.1z" fill="#2a78d6"/>
+<path d="M652.1,342.0v-13.5q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v13.5z" fill="#2a78d6"/>
+<path d="M672.2,342.0v-2.2q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v2.2z" fill="#2a78d6"/>
+<path d="M692.4,342.0v-17.4q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v17.4z" fill="#2a78d6"/>
+<path d="M712.5,342.0v-21.4q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v21.4z" fill="#2a78d6"/>
+<path d="M732.6,342.0v-23.4q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v23.4z" fill="#2a78d6"/>
+<path d="M752.7,342.0v-33.7q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v33.7z" fill="#2a78d6"/>
+<path d="M772.8,342.0v-116.0q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v116.0z" fill="#2a78d6"/>
+<text x="762.0" y="214.0" font-size="11" font-weight="600" fill="#c3c2b7" text-anchor="middle">6,219 in Dec 2026</text>
+<path d="M792.9,342.0v-1.8q0,-4.0 4.0,-4.0h10.1q4.0,0 4.0,4.0v1.8z" fill="#2a78d6"/>
+<text x="812.0" y="360.0" font-size="11" font-weight="400" fill="#898781" text-anchor="end">2027</text>
+<text x="28.0" y="400.0" font-size="14" font-weight="600" fill="#f0efec" text-anchor="start">Contributions per year</text>
+<text x="28.0" y="432.0" font-size="12" font-weight="400" fill="#c3c2b7" text-anchor="start">2027</text>
+<path d="M72.0,420.0h0.8q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-0.8z" fill="#2a78d6"/>
+<text x="84.8" y="432.0" font-size="12" font-weight="400" fill="#f0efec" text-anchor="start">299</text>
+<text x="28.0" y="456.0" font-size="12" font-weight="400" fill="#c3c2b7" text-anchor="start">2026</text>
+<path d="M72.0,444.0h246.0q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-246.0z" fill="#2a78d6"/>
+<text x="330.0" y="456.0" font-size="12" font-weight="400" fill="#f0efec" text-anchor="start">15,633</text>
+<text x="28.0" y="480.0" font-size="12" font-weight="400" fill="#c3c2b7" text-anchor="start">2025</text>
+<path d="M72.0,468.0h51.2q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-51.2z" fill="#2a78d6"/>
+<text x="135.2" y="480.0" font-size="12" font-weight="400" fill="#f0efec" text-anchor="start">3,452</text>
+<text x="28.0" y="504.0" font-size="12" font-weight="400" fill="#c3c2b7" text-anchor="start">2024</text>
+<path d="M72.0,492.0h38.0q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-38.0z" fill="#2a78d6"/>
+<text x="122.0" y="504.0" font-size="12" font-weight="400" fill="#f0efec" text-anchor="start">2,627</text>
+<text x="436.0" y="400.0" font-size="14" font-weight="600" fill="#f0efec" text-anchor="start">When it happens</text>
+<text x="812.0" y="400.0" font-size="12" font-weight="400" fill="#898781" text-anchor="end">average per day, all years</text>
+<text x="466.0" y="434.0" font-size="11" font-weight="400" fill="#898781" text-anchor="end">Mon</text>
+<rect x="474.0" y="420" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="502.0" y="420" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="530.0" y="420" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="558.0" y="420" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="586.0" y="420" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="614.0" y="420" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="642.0" y="420" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="670.0" y="420" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="698.0" y="420" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="726.0" y="420" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="754.0" y="420" width="26" height="20" rx="3" fill="#5598e7"/>
+<rect x="782.0" y="420" width="26" height="20" rx="3" fill="#86b6ef"/>
+<text x="466.0" y="456.0" font-size="11" font-weight="400" fill="#898781" text-anchor="end">Tue</text>
+<rect x="474.0" y="442" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="502.0" y="442" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="530.0" y="442" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="558.0" y="442" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="586.0" y="442" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="614.0" y="442" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="642.0" y="442" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="670.0" y="442" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="698.0" y="442" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="726.0" y="442" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="754.0" y="442" width="26" height="20" rx="3" fill="#5598e7"/>
+<rect x="782.0" y="442" width="26" height="20" rx="3" fill="#86b6ef"/>
+<text x="466.0" y="478.0" font-size="11" font-weight="400" fill="#898781" text-anchor="end">Wed</text>
+<rect x="474.0" y="464" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="502.0" y="464" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="530.0" y="464" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="558.0" y="464" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="586.0" y="464" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="614.0" y="464" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="642.0" y="464" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="670.0" y="464" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="698.0" y="464" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="726.0" y="464" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="754.0" y="464" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="782.0" y="464" width="26" height="20" rx="3" fill="#86b6ef"/>
+<text x="466.0" y="500.0" font-size="11" font-weight="400" fill="#898781" text-anchor="end">Thu</text>
+<rect x="474.0" y="486" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="502.0" y="486" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="530.0" y="486" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="558.0" y="486" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="586.0" y="486" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="614.0" y="486" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="642.0" y="486" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="670.0" y="486" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="698.0" y="486" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="726.0" y="486" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="754.0" y="486" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="782.0" y="486" width="26" height="20" rx="3" fill="#5598e7"/>
+<text x="466.0" y="522.0" font-size="11" font-weight="400" fill="#898781" text-anchor="end">Fri</text>
+<rect x="474.0" y="508" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="502.0" y="508" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="530.0" y="508" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="558.0" y="508" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="586.0" y="508" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="614.0" y="508" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="642.0" y="508" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="670.0" y="508" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="698.0" y="508" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="726.0" y="508" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="754.0" y="508" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="782.0" y="508" width="26" height="20" rx="3" fill="#5598e7"/>
+<text x="466.0" y="544.0" font-size="11" font-weight="400" fill="#898781" text-anchor="end">Sat</text>
+<rect x="474.0" y="530" width="26" height="20" rx="3" fill="#104281"/>
+<rect x="502.0" y="530" width="26" height="20" rx="3" fill="#104281"/>
+<rect x="530.0" y="530" width="26" height="20" rx="3" fill="#104281"/>
+<rect x="558.0" y="530" width="26" height="20" rx="3" fill="#2c2c2a"/>
+<rect x="586.0" y="530" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="614.0" y="530" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="642.0" y="530" width="26" height="20" rx="3" fill="#104281"/>
+<rect x="670.0" y="530" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="698.0" y="530" width="26" height="20" rx="3" fill="#2a78d6"/>
+<rect x="726.0" y="530" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="754.0" y="530" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="782.0" y="530" width="26" height="20" rx="3" fill="#5598e7"/>
+<text x="466.0" y="566.0" font-size="11" font-weight="400" fill="#898781" text-anchor="end">Sun</text>
+<rect x="474.0" y="552" width="26" height="20" rx="3" fill="#104281"/>
+<rect x="502.0" y="552" width="26" height="20" rx="3" fill="#2c2c2a"/>
+<rect x="530.0" y="552" width="26" height="20" rx="3" fill="#104281"/>
+<rect x="558.0" y="552" width="26" height="20" rx="3" fill="#2c2c2a"/>
+<rect x="586.0" y="552" width="26" height="20" rx="3" fill="#104281"/>
+<rect x="614.0" y="552" width="26" height="20" rx="3" fill="#104281"/>
+<rect x="642.0" y="552" width="26" height="20" rx="3" fill="#104281"/>
+<rect x="670.0" y="552" width="26" height="20" rx="3" fill="#104281"/>
+<rect x="698.0" y="552" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="726.0" y="552" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="754.0" y="552" width="26" height="20" rx="3" fill="#1c5cab"/>
+<rect x="782.0" y="552" width="26" height="20" rx="3" fill="#5598e7"/>
+<text x="487.0" y="586.0" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">Jan</text>
+<text x="515.0" y="586.0" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">Feb</text>
+<text x="543.0" y="586.0" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">Mar</text>
+<text x="571.0" y="586.0" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">Apr</text>
+<text x="599.0" y="586.0" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">May</text>
+<text x="627.0" y="586.0" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">Jun</text>
+<text x="655.0" y="586.0" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">Jul</text>
+<text x="683.0" y="586.0" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">Aug</text>
+<text x="711.0" y="586.0" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">Sep</text>
+<text x="739.0" y="586.0" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">Oct</text>
+<text x="767.0" y="586.0" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">Nov</text>
+<text x="795.0" y="586.0" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">Dec</text>
+<text x="692.0" y="611.0" font-size="11" font-weight="400" fill="#898781" text-anchor="end">fewer</text>
+<rect x="698" y="601" width="14" height="12" rx="2" fill="#104281"/>
+<rect x="714" y="601" width="14" height="12" rx="2" fill="#1c5cab"/>
+<rect x="730" y="601" width="14" height="12" rx="2" fill="#2a78d6"/>
+<rect x="746" y="601" width="14" height="12" rx="2" fill="#5598e7"/>
+<rect x="762" y="601" width="14" height="12" rx="2" fill="#86b6ef"/>
+<text x="812.0" y="611.0" font-size="11" font-weight="400" fill="#898781" text-anchor="end">more</text>
+<text x="28.0" y="642.0" font-size="11" font-weight="400" fill="#898781" text-anchor="start">Updated every day from my contribution calendar. Finished years are kept as they were.</text>
+</svg>
